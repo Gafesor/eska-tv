@@ -1,0 +1,6 @@
+{
+  "franjas": [
+    { "nombre": "Mañana", "desde": "00:00", "hasta": "15:00", "videos": ["https://raw.githubusercontent.com/Gafesor/eska-tv/main/videos/manana.mp4"] },
+    { "nombre": "Tarde", "desde": "15:00", "hasta": "24:00", "videos": ["https://raw.githubusercontent.com/Gafesor/eska-tv/main/videos/tarde.mp4"] }
+  ]
+}

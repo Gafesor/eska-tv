@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<component name="ConfigTask" extends="Task">
+    <interface>
+        <field id="texto" type="string" />
+        <field id="listos" type="assocarray" />
+        <field id="estado" type="string" value="sin consultar" />
+    </interface>
+    <script type="text/brightscript" uri="ConfigTask.brs" />
+    <script type="text/brightscript" uri="pkg:/source/ajustes.brs" />
+    <script type="text/brightscript" uri="pkg:/source/franjas.brs" />
+</component>

@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<component name="MenuScene" extends="Scene">
+    <script type="text/brightscript" uri="MenuScene.brs" />
+    <script type="text/brightscript" uri="pkg:/source/franjas.brs" />
+    <children>
+        <Poster id="marca" uri="pkg:/images/inicio_fhd.png" width="1920" height="1080" />
+        <Video id="video" width="1920" height="1080" visible="false" enableUI="false" enableTrickPlay="false" />
+        <Group id="info" visible="false">
+            <Rectangle translation="[60,60]" width="1100" height="260" color="0x000000CC" />
+            <Label id="infoTexto" translation="[100,90]" width="1020" height="200" wrap="true" font="font:SmallSystemFont" />
+        </Group>
+        <Timer id="reloj" repeat="true" duration="15" />
+    </children>
+</component>
