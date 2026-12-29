@@ -1,6 +1,5 @@
-Sube aquí los videos del menú con estos nombres exactos:
+El menú (19 minutos) va en tres partes que la tele reproduce seguidas y repite:
 
-- `manana.mp4`: se ve hasta las 15:00
-- `tarde.mp4`: se ve desde las 15:00
+- `menu-1.mp4`, `menu-2.mp4`, `menu-3.mp4`
 
-MP4 (H.264), 1920 × 1080, menos de 100 MB cada uno. Con uno solo basta: se repite todo el día.
+MP4 (H.264), 1920 × 1080, menos de 100 MB cada uno. La lista y los horarios están en `config.json`.

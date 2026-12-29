@@ -29,7 +29,8 @@ sub Main()
     revisar("dos videos, de tarde", ElegirFranjaLista(c, 1000, dos).videos[0], t)
     revisar("ninguno listo", ElegirFranjaLista(c, 1000, {}), invalid)
     real = ParseJson(ReadAsciiFile("pkg:/config.json"))
-    revisar("config publicada", VideosDeConfig(real).count(), 2)
+    revisar("config publicada", VideosDeConfig(real).count(), 3)
+    revisar("orden publicado", Right(ElegirFranja(real, 1200).videos[2], 10), "menu-3.mp4")
     if m.fallas = 0 then print "TODO BIEN" else print "FALLAS: "; m.fallas
 end sub
 

@@ -1,7 +1,7 @@
 title=EsKa TV
 subtitle=Menú de mostrador
 major_version=1
-minor_version=1
+minor_version=2
 build_version=1
 mm_icon_focus_fhd=pkg:/images/icono_fhd.png
 mm_icon_focus_hd=pkg:/images/icono_hd.png

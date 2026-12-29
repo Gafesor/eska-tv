@@ -107,7 +107,7 @@ sub escribirInfo()
     minutos = ahora.getMinutes().toStr()
     if minutos.len() = 1 then minutos = "0" + minutos
     salto = chr(10)
-    texto = "EsKa TV 1.1" + salto
+    texto = "EsKa TV 1.2" + salto
     texto = texto + "Hora de la tele: " + ahora.getHours().toStr() + ":" + minutos + salto
     texto = texto + "Franja: " + m.nombreFranja + salto
     texto = texto + "Video: " + m.video.state + "   Red: " + m.tarea.estado

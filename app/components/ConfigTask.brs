@@ -22,6 +22,7 @@ sub vigilar()
         publicarGuardados(ParseJson(m.top.texto))
     end if
 
+    espera = 30000
     while true
         for each ruta in m.porBorrar
             m.archivos.delete(ruta)
@@ -41,9 +42,17 @@ sub vigilar()
 
         if enLinea and completos
             m.top.estado = "en linea"
+            espera = 30000
             sleep(300000)
+        else if enLinea
+            ' Espera cada vez mas (hasta 30 minutos) para no gastar internet
+            ' bajando una y otra vez un video que no se pudo guardar.
+            m.top.estado = "video incompleto"
+            sleep(espera)
+            espera = espera * 2
+            if espera > 1800000 then espera = 1800000
         else
-            if enLinea then m.top.estado = "video incompleto" else m.top.estado = "sin conexion"
+            m.top.estado = "sin conexion"
             sleep(30000)
         end if
     end while
